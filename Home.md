@@ -7,5 +7,5 @@ Run below commands to install Selenium Server jar. If you get port already in us
 
 cd C:\Users\s1196522\Downloads
 
-java -jar java -jar selenium-server-standalone-3.5.3.jar -role hub -port 4445
+java -jar java -jar selenium-server-standalone-3.5.3.jar -role hub -port 4449
 
