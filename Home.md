@@ -9,3 +9,7 @@ cd C:\Users\s1196522\Downloads
 
 java -jar java -jar selenium-server-standalone-3.5.3.jar -role hub -port 4449
 
+3.
+open a browser and navigate to http://localhost:4449/grid/console/
+
+If installation is successfull, the hub home page will be displayed:
