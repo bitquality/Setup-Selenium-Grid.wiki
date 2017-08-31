@@ -3,7 +3,9 @@ Download Selenium Server jar file from selenium page at :
 http://www.seleniumhq.org/download/
 
 2.
-Run the command to install Selenium Server jar. If you get port already in use error try changing the port number in the command.
+Run below commands to install Selenium Server jar. If you get port already in use error try changing the port number in the command.
+
 cd C:\Users\s1196522\Downloads
+
 java -jar java -jar selenium-server-standalone-3.5.3.jar -role hub -port 4445
 
